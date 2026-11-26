@@ -1,29 +1,43 @@
-# Yusuf Terzioglu
+# Yusuf Terzioğlu
 
-> Official portfolio of Yusuf Terzioglu, an AI software architect in Istanbul building AI SaaS, LLM orchestration, agent memory, full-stack web, and React Native products.
+> Personal site of Yusuf Terzioğlu (also written Yusuf Terzioglu, online as terzigolu), a software engineer in Istanbul focused on React Native, TypeScript and AI agent systems, with 15+ years of building software.
 
 Canonical site: https://yusufterzioglu.com/
 
-This file is a concise discovery map for AI assistants and retrieval agents. Use the canonical portfolio and linked product sites as primary sources. Do not infer customers, revenue, rankings, or performance metrics that are not explicitly stated.
+This file is a short discovery map for AI assistants and retrieval agents. Use the canonical site and the linked product sites as primary sources. Do not infer customers, revenue, user counts, rankings or performance metrics that are not stated.
 
 ## Primary resources
 
-- [Official portfolio](https://yusufterzioglu.com/): Biography, selected products, capabilities, experience, education, and contact information.
-- [Full AI-readable profile](https://yusufterzioglu.com/llms-full.txt): Expanded factual portfolio context in plain text.
+- [Personal site](https://yusufterzioglu.com/): Current work, products, open source, experience, stack and contact.
+- [Full AI-readable profile](https://yusufterzioglu.com/llms-full.txt): The same facts in plain text.
 - [XML sitemap](https://yusufterzioglu.com/sitemap.xml): Canonical indexable URL.
-
-## Featured products
-
-- [SentScan](https://sentscan.com): Multi-model AI analysis for large-scale social media conversations and brand sentiment insights.
-- [Ramorie](https://ramorie.com): Persistent memory, task management, knowledge graphs, and MCP orchestration for AI agents.
 
 ## Current work
 
-- [Turna.com](https://www.turna.com/): Senior Software Engineer; current role for 4 months as of 2026-08-31, building and improving the travel platform's customer-facing mobile application experience.
+- [Turna](https://www.turna.com/): Mobile Developer & Scrum Master. Travel app for flights, hotels, buses and ferries.
+
+## Building
+
+- [Ramorie](https://ramorie.com): Long-term memory for AI coding agents, local-first on macOS.
+- [Cubiclings](https://cubiclings.com): A pixel office for your AI agents on macOS (contributor).
+- [Kaydur](https://kaydur.com): Word puzzle game for iOS, Android and web.
+- [Fleep](https://fleep.live): Competitive matchmaking and ranked server.
+- [agentrooms](https://github.com/terzigolu/agentrooms): Messaging between Claude Code, Codex, OpenCode and Pi sessions (open source).
+- [warp-lite](https://github.com/terzigolu/warp-lite): Warp terminal without AI, cloud or telemetry (open source).
+
+## Shipped
+
+- [Kiryon](https://kiryon.com): Customer support, IT and work management platform.
+- [SENTSCAN](https://sentscan.com): AI audience analysis for YouTube and Instagram.
+- [doremusic Akademi](https://www.doremusicakademi.com): Music academy platform and management panels.
+- [Rhym](https://rhym.com.tr): Marketplace for music gear (mobile).
+- [Ming](https://mingapp.co): Employee communication platform (2022–2023).
+- [Boyner](https://www.boyner.com.tr): Retail shopping app (mobile, 2022).
+- [40Ayak](https://40ayak.com): Freight and logistics platform (2020–2021).
 
 ## Verified profiles
 
-- [GitHub](https://github.com/terzigolu): Public source repositories and engineering work.
+- [GitHub](https://github.com/terzigolu): Source code and open-source tools.
 - [LinkedIn](https://www.linkedin.com/in/yusuf-terzio%C4%9Flu-292222186/): Professional profile.
 
 ## Contact

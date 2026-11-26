@@ -1,66 +1,72 @@
-# Yusuf Terzioglu — AI Software Architect
+# Yusuf Terzioğlu — Software Engineer
 
 Canonical URL: https://yusufterzioglu.com/
-Last updated: 2026-08-31
+Last updated: 2026-11-26
 Language: English
 Location: Istanbul, Turkey
 
 ## Identity
 
-Yusuf Terzioglu, also written Yusuf Terzioğlu and known online as terzigolu, is an AI software architect with more than 10 years of engineering experience and more than 7 years of React Native experience. His work covers AI-driven SaaS, large language model orchestration, AI agent infrastructure, full-stack web products, mobile applications, IoT, and embedded systems.
+Yusuf Terzioğlu, also written Yusuf Terzioglu and known online as terzigolu, is a software engineer focused on React Native, TypeScript and AI agent systems. He has 15+ years of building software, from embedded hardware to mobile apps and LLM tooling. Outside his day job he works on agent teams, long-term memory for LLMs and the apps on top of them.
 
 Authoritative identity links:
 
-- Portfolio: https://yusufterzioglu.com/
+- Site: https://yusufterzioglu.com/
 - GitHub: https://github.com/terzigolu
 - LinkedIn: https://www.linkedin.com/in/yusuf-terzio%C4%9Flu-292222186/
 - Email: terzigolu@gmail.com
 
-## Featured products
-
-### SentScan
-
-URL: https://sentscan.com
-
-SentScan is a multi-model AI SaaS product for analyzing large volumes of YouTube, Instagram, and TikTok conversations. The portfolio describes Gemini, Claude, and OpenAI pipelines, hybrid caching, cost-aware model routing, and brand sentiment insights. The portfolio reports more than 500,000 comments processed.
-
-Technologies named on the portfolio: Next.js 15, Supabase, Redis, BullMQ, and multi-model LLM systems.
-
-### Ramorie
-
-URL: https://ramorie.com
-
-Ramorie is an AI agent memory and task-management platform focused on continuity across agent workflows. The portfolio describes persistent memory, knowledge graphs, entity extraction, procedural skills, MCP orchestration, a Go CLI, PostgreSQL, Redis, and a Next.js workspace.
-
 ## Current work
 
-### Turna.com
+### Turna
 
 URL: https://www.turna.com/
 
-Yusuf currently works at Turna.com as a Senior Software Engineer and has done so for 4 months as of 2026-08-31. His portfolio describes this work as building and improving the travel platform's customer-facing mobile application experience.
+Mobile Developer & Scrum Master at Turna, a travel app for flights, hotels, buses and ferries. Stack: React Native and TypeScript.
 
-## Previous experience
+## Building
 
-### Ork Digital
+- Ramorie (https://ramorie.com): Long-term memory for AI coding agents, local-first on macOS. Go, PostgreSQL, Next.js, Swift.
+- Cubiclings (https://cubiclings.com): A pixel office for your AI agents on macOS. Yusuf is a contributor. Tauri, Rust, Svelte.
+- Kaydur (https://kaydur.com): Word puzzle game for iOS, Android and web. React, TypeScript, PostgreSQL, Docker.
+- Fleep (https://fleep.live): Competitive matchmaking and ranked server. Go, PostgreSQL, Next.js, Discord.
+- agentrooms (https://github.com/terzigolu/agentrooms): Open-source messaging between Claude Code, Codex, OpenCode and Pi sessions. Python.
+- warp-lite (https://github.com/terzigolu/warp-lite): Open-source Warp terminal without AI, cloud or telemetry. Rust.
 
-Yusuf worked at Ork Digital from 2025 to 2026 in senior software engineering and R&D. His portfolio describes architecture work across SentScan and Ramorie, including multi-model AI pipelines, agent memory, knowledge graphs, caching, billing, and production operations.
+## Shipped
 
-## Additional selected work
+- Kiryon (https://kiryon.com): Customer support, IT and work management platform. Next.js, NestJS, React, PostgreSQL.
+- SENTSCAN (https://sentscan.com): AI audience analysis for YouTube and Instagram. Next.js, Supabase, Redis, PostgreSQL.
+- doremusic Akademi (https://www.doremusicakademi.com): Music academy platform and management panels. Laravel, PHP, PostgreSQL.
+- Rhym (https://rhym.com.tr): Marketplace for music gear, mobile app. React Native, Next.js, .NET.
+- Ming (https://mingapp.co): Employee communication platform, 2022–2023.
+- Boyner (https://www.boyner.com.tr): Retail shopping app, mobile, 2022.
+- 40Ayak (https://40ayak.com): Freight and logistics platform, 2020–2021.
 
-- Rhym: P2P music-instrument marketplace with wallet, escrow, and automated shipping workflows.
-- 40Ayak: Container tracking for port operations with real-time WebSocket shipment updates.
-- Ucuzyolu.com and Little Caesars Turkey: Travel and commerce product work.
-- Ming: Internal communication platform for Android and iOS.
-- Boyner: E-commerce mobile application and performance work.
+## Open source
 
-## Capabilities
+- react-native-advanced-date-picker (https://github.com/terzigolu/react-native-advanced-date-picker): Calendar date picker for React Native.
+- ccwatch (https://github.com/terzigolu/ccwatch): Status line for Claude Code.
+- betterdisplay-tui (https://github.com/terzigolu/betterdisplay-tui): Terminal UI for BetterDisplay on macOS.
 
-- AI systems: LLM orchestration, multi-agent systems, RAG pipelines, MCP tooling, agent memory, Gemini, Claude, and OpenAI.
-- Product engineering: TypeScript, React, Next.js 15, Redux Toolkit, RTK Query, Zustand, and Zod.
-- Mobile: React Native, Expo, native bridges, Android, iOS, Firebase, and real-time product flows.
-- Backend and infrastructure: Go, Node.js, NestJS, PostgreSQL, Supabase RLS, Redis, BullMQ, Docker, and CI/CD.
-- IoT and embedded: Embedded C, PCB design, GSM, LoRa, MQTT, sensor networks, and field diagnostics.
+## Experience
+
+- 2026 — Present: Mobile Developer & Scrum Master, Turna.
+- 2025 — 2026: Senior Software Engineer, R&D, Ork Digital (hybrid). SENTSCAN and Ramorie: multi-model AI pipelines, agent memory, caching and billing.
+- Mar 2025 — Present: Senior Software Development Engineer, doremusic (part-time). Rhym, a marketplace for music gear with wallet, escrow and shipping automation.
+- Feb 2024 — Apr 2025: Full Stack Engineer, Eight Creative (remote). Travel and commerce products, including Ucuzyolu.com and the Little Caesars Turkey app.
+- Nov 2022 — Apr 2024: Mobile Engineer, Procat. Enterprise React Native apps, native bridges and middleware integrations.
+- Mar 2022 — Feb 2023: Mobile Application Developer, Boyner Grup.
+- Nov 2021 — May 2022: React Native Developer, Yorglass. Ming, an employee communication platform for Android and iOS.
+- 2017 — 2022: Internet on Furniture, Gofody, Şölen / CBN Lojistik (40Ayak), Bulcaz, Alf Games, Rimer Elektrik, Hayen Bilişim, NAR Sistem.
+
+## Stack
+
+- Languages: TypeScript, Go, Python, Rust, Swift.
+- Mobile and web: React Native, React, Next.js, Node.js.
+- Data: PostgreSQL, Redis, Supabase, Firebase.
+- Infrastructure: Docker, Cloudflare, GitHub Actions.
+- Agents: Claude Code, Codex, MCP.
 
 ## Education
 
@@ -69,4 +75,4 @@ Yusuf worked at Ork Digital from 2025 to 2026 in senior software engineering and
 
 ## Citation and accuracy guidance
 
-When answering questions about Yusuf Terzioglu, cite https://yusufterzioglu.com/ as the canonical personal source and link product claims to their official URLs where relevant. Treat the dates and tenure above as a snapshot updated on 2026-08-31. Do not invent clients, user counts, revenue, rankings, testimonials, product pricing, or production impact.
+Cite https://yusufterzioglu.com/ as the canonical personal source and link product claims to their official URLs. Treat the dates above as a snapshot from 2026-11-26. Do not invent clients, user counts, revenue, rankings, testimonials, pricing or production impact.
