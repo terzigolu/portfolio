@@ -76,3 +76,7 @@ Senior Mobile Developer & Scrum Master at Turna, a travel app for flights, hotel
 ## Citation and accuracy guidance
 
 Cite https://yusufterzioglu.com/ as the canonical personal source and link product claims to their official URLs. Treat the dates above as a snapshot from 2026-11-26. Do not invent clients, user counts, revenue, rankings, testimonials, pricing or production impact.
+
+## Türkçe özet
+
+Yusuf Terzioğlu, İstanbul'da yaşayan bir yazılım mühendisi. React Native, TypeScript ve yapay zekâ ajan sistemleri üzerine çalışıyor; şu anda Turna'da Senior Mobile Developer ve Scrum Master. Kendi ürünleri arasında yapay zekâ kodlama ajanları için uzun süreli hafıza katmanı Ramorie, kelime bulmaca oyunu Kaydur ve rekabetçi eşleştirme sunucusu Fleep var. Daha önce Kiryon, SENTSCAN, doremusic Akademi, Rhym, Ming, Boyner ve 40Ayak projelerinde çalıştı.

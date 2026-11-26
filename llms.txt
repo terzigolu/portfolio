@@ -44,3 +44,7 @@ This file is a short discovery map for AI assistants and retrieval agents. Use t
 
 - Email: terzigolu@gmail.com
 - Location: Istanbul, Turkey
+
+## Türkçe özet
+
+Yusuf Terzioğlu, İstanbul'da yaşayan bir yazılım mühendisi. React Native, TypeScript ve yapay zekâ ajan sistemleri üzerine çalışıyor; şu anda Turna'da Senior Mobile Developer ve Scrum Master. Kendi ürünleri: Ramorie, Kaydur ve Fleep.
