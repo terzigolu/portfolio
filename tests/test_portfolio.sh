@@ -85,7 +85,7 @@ assert_not_contains "$js" 'IntersectionObserver' "no IntersectionObserver-driven
 
 assert_contains "$html" 'Software engineer focused on <strong>React Native, TypeScript and AI agent systems</strong>' "hero states the README identity line"
 assert_contains "$html" '15+ years' "hero states 15+ years"
-assert_contains "$html" 'Mobile Developer &amp; Scrum Master' "current Turna role is visible"
+assert_contains "$html" 'Senior Mobile Developer &amp; Scrum Master' "current Turna role is visible"
 assert_contains "$html" 'href="https://www.turna.com/"' "Turna links to the employer"
 
 for url in https://ramorie.com https://cubiclings.com https://kaydur.com https://fleep.live \
@@ -147,7 +147,7 @@ for ai_file in "$llms" "$llms_full"; do
   assert_contains "$ai_file" 'https://yusufterzioglu.com/' "${ai_file:t} declares the canonical site"
   assert_contains "$ai_file" 'https://ramorie.com' "${ai_file:t} links Ramorie"
   assert_contains "$ai_file" 'https://www.turna.com/' "${ai_file:t} links Turna"
-  assert_contains "$ai_file" 'Mobile Developer & Scrum Master' "${ai_file:t} names the current Turna role"
+  assert_contains "$ai_file" 'Senior Mobile Developer & Scrum Master' "${ai_file:t} names the current Turna role"
   assert_contains "$ai_file" 'React Native, TypeScript and AI agent systems' "${ai_file:t} states the identity line"
   assert_not_contains "$ai_file" 'AI Software Architect' "${ai_file:t} drops the retired title"
   assert_not_contains "$ai_file" '500,000' "${ai_file:t} drops the retired comment count"

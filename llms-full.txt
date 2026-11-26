@@ -22,7 +22,7 @@ Authoritative identity links:
 
 URL: https://www.turna.com/
 
-Mobile Developer & Scrum Master at Turna, a travel app for flights, hotels, buses and ferries. Stack: React Native and TypeScript.
+Senior Mobile Developer & Scrum Master at Turna, a travel app for flights, hotels, buses and ferries. Stack: React Native and TypeScript.
 
 ## Building
 
@@ -51,7 +51,7 @@ Mobile Developer & Scrum Master at Turna, a travel app for flights, hotels, buse
 
 ## Experience
 
-- 2026 — Present: Mobile Developer & Scrum Master, Turna.
+- 2026 — Present: Senior Mobile Developer & Scrum Master, Turna.
 - 2025 — 2026: Senior Software Engineer, R&D, Ork Digital (hybrid). SENTSCAN and Ramorie: multi-model AI pipelines, agent memory, caching and billing.
 - Mar 2025 — Present: Senior Software Development Engineer, doremusic (part-time). Rhym, a marketplace for music gear with wallet, escrow and shipping automation.
 - Feb 2024 — Apr 2025: Full Stack Engineer, Eight Creative (remote). Travel and commerce products, including Ucuzyolu.com and the Little Caesars Turkey app.
