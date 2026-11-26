@@ -108,7 +108,7 @@ assert_contains "$html" 'href="mailto:terzigolu@gmail.com"' "email contact exist
 
 missing_refs=0
 for ref in $(rg -o --no-filename '(?:src|href)="[^"#][^"]*"' -r '$0' "$html" | sed -E 's/^(src|href)="//; s/"$//' | rg -v '^(https?:|mailto:|tel:)'); do
-  [[ -e "$repo_root/$ref" ]] || { print -u2 "  missing: $ref"; missing_refs=$((missing_refs + 1)); }
+  [[ -e "$repo_root/${ref%%\?*}" ]] || { print -u2 "  missing: $ref"; missing_refs=$((missing_refs + 1)); }
 done
 for ref in $(rg -o --no-filename 'srcset="[^"]+"' "$html" | sed -E 's/^srcset="//; s/"$//' | tr ',' '\n' | awk '{print $1}'); do
   [[ -e "$repo_root/$ref" ]] || { print -u2 "  missing: $ref"; missing_refs=$((missing_refs + 1)); }
